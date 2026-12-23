@@ -1,0 +1,17 @@
+# KodaForge
+
+Small, deterministic open-source tools, measured specifications, and verifiable rule checkers for game UI developers, mobile app publishers, and creator workflows.
+
+## Open-Source Projects (MIT)
+
+| Repository | Focus | Live Reference / Companion |
+| :--- | :--- | :--- |
+| [**nine-slice-ui-margins**](https://github.com/kodaforge/nine-slice-ui-margins) | Measured 9-slice game UI margins, 52px zero-center collapse floor validator, Godot 4 / CSS starter & Agent `SKILL.md` | [FreeUI 9-Slice Guide & Frame](https://freeui.net/guides/sliced-frame/) |
+| [**mobile-app-review-preflight**](https://github.com/kodaforge/mobile-app-review-preflight) | iOS App Store Guideline 2.1 / 5.1.1(v) & Google Play pre-submission review checklist, CLI preflight & Agent `SKILL.md` | [Dev4Store Submission Guides](https://dev4store.com/en/guides) |
+| [**ypp-rolling-hours-planner**](https://github.com/kodaforge/ypp-rolling-hours-planner) | YouTube Partner Program 365-day rolling watch-hour expiration & 90-day Shorts eligibility calculator | [YTGuide Creator Docs](https://ytguide.com/) |
+| [**puzzle-card-rule-verifiers**](https://github.com/kodaforge/puzzle-card-rule-verifiers) | Deterministic rule verifiers for Filipino Tongits draw-call tiebreakers, 7-slot triple-tile trays & 4-unit water sort | [Tongits Call-Draw Practice](https://tongits.online/practice/call-draw/) · [Frogame Originals](https://frogame.com/originals/) |
+
+## Principles
+
+- **Verifiable over vague**: every rule, pixel boundary, and threshold is backed by runnable checks or reproducible sample data.
+- **Local-first & zero lock-in**: standard MIT-licensed scripts, plain CSV/JSON fixtures, and no required accounts.
