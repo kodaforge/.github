@@ -13,6 +13,10 @@ Small, deterministic open-source tools, measured specifications, and verifiable 
 | [**ypp-rolling-hours-planner**](https://github.com/kodaforge/ypp-rolling-hours-planner) | YouTube Partner Program 365-day rolling watch-hour expiration & 90-day Shorts eligibility calculator | [YTGuide Creator Docs](https://ytguide.com/) |
 | [**puzzle-card-rule-verifiers**](https://github.com/kodaforge/puzzle-card-rule-verifiers) | Deterministic rule verifiers for Filipino Tongits draw-call tiebreakers, 7-slot triple-tile trays & 4-unit water sort | [Tongits Call-Draw Practice](https://tongits.online/practice/call-draw/) · [Frogame Originals](https://frogame.com/originals/) |
 
+| [**sprite-cutter-skill**](https://github.com/kodaforge/sprite-cutter-skill) | Soft chroma-key sprite-sheet extractor with neighbor isolation, exact crop `manifest.json` & unit tests | [Sprite Cutter](https://github.com/kodaforge/sprite-cutter-skill) |
+| [**animal-parts-animation-skill**](https://github.com/kodaforge/animal-parts-animation-skill) | 2D articulated animal part-rigging recipes, atlas contract schema & automated auditor | [Animation Skill](https://github.com/kodaforge/animal-parts-animation-skill) |
+| [**macos-disk-cleanup-skill**](https://github.com/kodaforge/macos-disk-cleanup-skill) | Safety-first macOS cache cleanup skill with Green/Yellow/Red tiers & dry-run previews | [Cleanup Skill](https://github.com/kodaforge/macos-disk-cleanup-skill) |
+
 ## Principles
 
 - **Verifiable over vague**: every rule, pixel boundary, and threshold is backed by runnable checks or reproducible sample data.
