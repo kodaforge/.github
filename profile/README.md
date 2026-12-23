@@ -7,6 +7,7 @@ Small, deterministic open-source tools, measured specifications, and verifiable 
 | Repository | Focus | Live Reference / Companion |
 | :--- | :--- | :--- |
 | [**fable5-mode**](https://github.com/kodaforge/fable5-mode) | Claude Code skill + guard hooks (plan gate, model ceiling, per-task enforcement) for disciplined planning, self-verification & sub-agent routing | [KodaForge](https://github.com/kodaforge/fable5-mode) |
+| [**godot-gamedev-skill**](https://github.com/kodaforge/godot-gamedev-skill) | AI agent skill + 20-command headless CLI (`lint`, `check`, `test`, `shot`, `film`, `verify`, `dist`) to build & ship Godot 4 games as pure text | [Godot 4 Playbook](https://github.com/kodaforge/godot-gamedev-skill) |
 | [**nine-slice-ui-margins**](https://github.com/kodaforge/nine-slice-ui-margins) | Measured 9-slice game UI margins, 52px zero-center collapse floor validator, Godot 4 / CSS starter & Agent `SKILL.md` | [FreeUI 9-Slice Guide & Frame](https://freeui.net/guides/sliced-frame/) |
 | [**mobile-app-review-preflight**](https://github.com/kodaforge/mobile-app-review-preflight) | iOS App Store Guideline 2.1 / 5.1.1(v) & Google Play pre-submission review checklist, CLI preflight & Agent `SKILL.md` | [Dev4Store Submission Guides](https://dev4store.com/en/guides) |
 | [**ypp-rolling-hours-planner**](https://github.com/kodaforge/ypp-rolling-hours-planner) | YouTube Partner Program 365-day rolling watch-hour expiration & 90-day Shorts eligibility calculator | [YTGuide Creator Docs](https://ytguide.com/) |
